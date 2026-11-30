@@ -3,9 +3,9 @@
 ```python
 class Eunchan:
     school   = "Duke University · Bioengineering"
-    research = "Medical-imaging ML @ MI2RL"
+    research = "Medical-imaging ML @ Duke, Stanford, MIT, AMC"
     building = "3D-printed prosthetics @ 3D CURE"
-    stack    = ["Python", "PyTorch", "TypeScript", "React", "Supabase", "Docker"]
+    stack    = ["Python", "Java", "PyTorch", "TypeScript", "React", "Supabase", "Docker"]
 ```
 
 **Selected work**
