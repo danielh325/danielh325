@@ -15,8 +15,8 @@ BME + CS at Duke · Karsh International Scholar · Founder of 3D CURE
 
 | Project | What it is |
 |---|---|
-| [**Freefall**](https://github.com/danielh325/freefall) | A macOS bar that sees your screen and does things for you, powered by your own Claude Code login. Swift. |
-| [**TB detection on chest X-rays**](https://github.com/danielh325/eunchan_tb) | LoRA-adapted foundation models for TREAT-MMTB (MICCAI 2026), including the label bug I had to track down and where the models still fail. PyTorch. |
+| [**Aurafall**](https://github.com/danielh325/aurafall) | A macOS bar that sees your screen and does things for you, powered by your own Claude Code login. Swift. |
+| [**TB detection on chest X-rays**](https://github.com/danielh325/eunchan_tb) | LoRA-adapted foundation models for TREAT-MMTB (MICCAI 2026): F1 0.99 internally and about 0.90 on two hospitals the model never saw. PyTorch. |
 | [**Rare-disease diagnosis**](https://github.com/danielh325/EVA_MVA2026) | Found the causal *BUB1B* variants (100/100 against the clinical answer key), then ranked drugs to repurpose. Python. |
 | [**EatAway NutriScan**](https://github.com/danielh325/eataway-nutriscan) | Menu photo in, estimated macros for every dish out, with CLIP running in the browser. TypeScript. |
 | [**Cat qubit simulation**](https://github.com/danielh325/Alice-Bob-Challenge-BSE) | Bit-flip, phase-flip and readout simulations for the Alice & Bob challenge, backed by 400+ tests. Python. |
@@ -26,5 +26,7 @@ BME + CS at Duke · Karsh International Scholar · Founder of 3D CURE
 Making CT models flag their own uncertain cases (Duke CVIT) and thyroid ultrasound AI (MI2RL, Asan Medical Center).
 
 **Tools:** Python · PyTorch · MONAI · TypeScript · React · Swift · Docker · Slurm
+
+**Live sites:** [3D CURE](https://3d-cure.vercel.app/) · [Teen Research Association](https://danielh325.github.io/tra/) · [EatAway](https://danielh325.github.io/eataway/) · [GeoNDC Monitor](https://danielh325.github.io/geondc/)
 
 Feedback, issues and pull requests are welcome on any of these.
