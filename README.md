@@ -16,7 +16,7 @@ BME + CS at Duke · Karsh International Scholar · Founder of 3D CURE
 | Project | What it is |
 |---|---|
 | [**Aurafall**](https://github.com/danielh325/aurafall) | A macOS bar that sees your screen and does things for you, powered by your own Claude Code login. Swift. |
-| [**TB detection on chest X-rays**](https://github.com/danielh325/eunchan_tb) | LoRA-adapted foundation models for TREAT-MMTB (MICCAI 2026): F1 0.99 internally and about 0.90 on two hospitals the model never saw. PyTorch. |
+| [**TB detection on chest X-rays**](https://github.com/danielh325/eunchan_tb) | LoRA-adapted foundation models for TREAT-MMTB (MICCAI 2026): F1 0.99 internally, 0.90 on two hospitals the model never saw and 0.83 on the challenge set. PyTorch. |
 | [**Rare-disease diagnosis**](https://github.com/danielh325/EVA_MVA2026) | Found the causal *BUB1B* variants (100/100 against the clinical answer key), then ranked drugs to repurpose. Python. |
 | [**EatAway NutriScan**](https://github.com/danielh325/eataway-nutriscan) | Menu photo in, estimated macros for every dish out, with CLIP running in the browser. TypeScript. |
 | [**Cat qubit simulation**](https://github.com/danielh325/Alice-Bob-Challenge-BSE) | Bit-flip, phase-flip and readout simulations for the Alice & Bob challenge, backed by 400+ tests. Python. |
