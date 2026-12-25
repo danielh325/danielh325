@@ -27,7 +27,7 @@ BME + CS at Duke · Karsh International Scholar · Founder of 3D CURE
 | **GeoNDC Monitor** | Climate pledges, emissions and live air quality for 54 African countries | [Live site](https://danielh325.github.io/geondc/) · [Code](https://github.com/danielh325/Teens-in-AI-challenge) |
 | **EatAway NutriScan** | Menu photo in, estimated calories and macros for each dish out | [Live app](https://danielh325.github.io/eataway/) · [Code](https://github.com/danielh325/eataway-nutriscan) |
 | **Aurafall** | A macOS bar that sees your screen and does things for you, using your own Claude Code login | [Build it](https://github.com/danielh325/aurafall#getting-started) |
-| **BiRAT Compression** | Desktop app that finds, copies and zips DICOM studies | [Install it](https://github.com/danielh325/BiRAT-Compression#getting-started) |
+| **BiRAT Compression** | Desktop app that finds and zips DICOM studies | [Install it](https://github.com/danielh325/BiRAT-Compression#getting-started) |
 | **Teen Research Association** | Research opportunities and a student journal for teenagers | [Live site](https://danielh325.github.io/tra/) · [Code](https://github.com/danielh325/teenresearchassociation) |
 
 ## Working on now
